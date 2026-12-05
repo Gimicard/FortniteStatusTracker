@@ -44,4 +44,6 @@ while True:
     else:
         print("Fortnite-Gruppe nicht gefunden.")
 
+    print()
+
     time.sleep(1)
